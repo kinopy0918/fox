@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>FOX — 個人用オートメーション</title>
+<style>
+  :root { color-scheme: light dark; }
+  body { font-family: -apple-system, "Hiragino Sans", "Noto Sans JP", sans-serif;
+         max-width: 42rem; margin: 0 auto; padding: 3rem 1.25rem; line-height: 1.8; }
+  h1 { font-size: 1.6rem; margin-bottom: .25rem; }
+  .sub { opacity: .65; margin-top: 0; }
+  h2 { font-size: 1.05rem; margin-top: 2.5rem; }
+  ul { padding-left: 1.2rem; }
+  footer { margin-top: 3.5rem; padding-top: 1.25rem; border-top: 1px solid rgba(128,128,128,.3);
+           font-size: .85rem; opacity: .7; }
+  a { color: inherit; }
+</style>
+</head>
+<body>
+<h1>FOX</h1>
+<p class="sub">樹下有斗の個人用オートメーション・アシスタント</p>
+
+<p>FOX は、開発者本人が自分の作業を自動化するために作った私用のツールです。一般公開・配布はしておらず、利用者は開発者本人のみです。開発者自身のパソコン上でのみ動作します。</p>
+
+<h2>できること</h2>
+<ul>
+  <li>自分宛のメールから、必要な連絡や添付ファイルを探して取り出す</li>
+  <li>スプレッドシートや資料の作成・更新を代行する</li>
+  <li>定型の集計・整理作業をまとめて処理する</li>
+</ul>
+
+<h2>Google アカウントへのアクセス</h2>
+<p>FOX は Google の API を通じて、開発者本人の Gmail を<strong>閲覧のみ</strong>の権限（<code>gmail.readonly</code>）で読みます。メールの送信・変更・削除はできません。取得した内容は本人のパソコンの中だけで扱い、外部のサーバーへ送信することも、第三者へ渡すこともありません。</p>
+
+<p>詳しくは <a href="./privacy.html">プライバシーポリシー</a> をご覧ください。</p>
+
+<footer>
+  <p>FOX is a personal automation assistant built and used solely by its developer. It is not distributed or offered to other users. It accesses the developer's own Gmail in read-only mode and runs entirely on the developer's own machine.</p>
+  <p>お問い合わせ: y.kinoshita0918@gmail.com</p>
+</footer>
+</body>
+</html>
